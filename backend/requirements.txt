@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pymongo
+motor
+passlib
+bcrypt
+argon2_cffi
+python-jose
+pyjwt
+python-multipart
